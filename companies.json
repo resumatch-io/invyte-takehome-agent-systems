@@ -1,0 +1,12 @@
+[
+  { "name": "Infosys", "city": "Bengaluru", "website": "https://www.infosys.com" },
+  { "name": "Wipro", "city": "Bengaluru", "website": "https://www.wipro.com" },
+  { "name": "Mphasis", "city": "Bengaluru", "website": "https://www.mphasis.com" },
+  { "name": "Happiest Minds Technologies", "city": "Bengaluru", "website": "https://www.happiestminds.com" },
+  { "name": "Razorpay", "city": "Bengaluru", "website": "https://razorpay.com" },
+  { "name": "Cyient", "city": "Hyderabad", "website": "https://www.cyient.com" },
+  { "name": "Darwinbox", "city": "Hyderabad", "website": "https://darwinbox.com" },
+  { "name": "Keka", "city": "Hyderabad", "website": "https://www.keka.com" },
+  { "name": "Zenoti", "city": "Hyderabad", "website": "https://www.zenoti.com" },
+  { "name": "Hyland India", "city": "Hyderabad", "website": "https://www.hyland.com" }
+]
